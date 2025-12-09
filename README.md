@@ -69,6 +69,7 @@ python app.py
 ## Структура проекта
 ```
 MeteoFarm/
+├── ARIMA_model.ipynb          ← Google Colab ноутбук для обучения моделей
 ├── app.py                     ← основное веб-приложение
 ├── templates/index.html       ← оформление
 ├── static/style.css           ← оформление
