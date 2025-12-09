@@ -1,0 +1,17 @@
+body {
+    background: linear-gradient(135deg, #e0f7fa, #80deea);
+    min-height: 100vh;
+}
+.table {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+.btn-primary {
+    background: #0277bd;
+    border: none;
+}
+.btn-primary:hover {
+    background: #01579b;
+}
